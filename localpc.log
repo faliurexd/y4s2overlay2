@@ -1,0 +1,13 @@
+W 00000256e2ce3280  SESSION 000002564b131c20  VIEW 0000025628e4c3f0
+
+=== session PCs ===
+  rec+0b00 pc 00000256d219bd90 cam 00000256d223ad80 pawn 00000256bcd22800
+            campos ( 104.85, 129.93,  1.85)  pawneye ( 104.85, 129.93,  1.85)  MATCH
+
+=== View pointer fields that resolve to a vtable ===
+
+=== cam mgr owners ===
+  cam 00000256d223ad80 +118 -> 00000256d219bd90 vt 31bf738 (== pc)
+  cam 00000256d223ad80 +120 -> 00000256d223ad80 vt 31c1890 
+  cam 00000256d223ad80 +0a8 -> 00000256bcd22800 vt 31bedd8 
+  cam 00000256d223ad80 +0b0 -> 00000256bcd22800 vt 31bedd8 
